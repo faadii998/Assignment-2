@@ -7,6 +7,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: ./we-assignment-2-solution
+
     services:
       postgres:
         image: postgres:16
